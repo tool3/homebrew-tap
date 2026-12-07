@@ -1,26 +1,26 @@
 class Dvd < Formula
   desc "Create beautiful animated SVGs"
   homepage "https://github.com/tool3/dvd-cli"
-  version "1.4.1"
+  version "1.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tool3/dvd/releases/download/v1.4.1/dvd-darwin-arm64.tar.gz"
-      sha256 "157ec7c6f452cdef198c289f7a4671ff86347496138fecbaa3fb4026fdfb44af"
+      url "https://github.com/tool3/dvd/releases/download/v1.4.2/dvd-darwin-arm64.tar.gz"
+      sha256 "1f7329314ceacc67d954c200094a62496d484509b5e6a39a2cf3a67eed4eb74a"
     else
-      url "https://github.com/tool3/dvd/releases/download/v1.4.1/dvd-darwin-x64.tar.gz"
-      sha256 "686d3b59fa46eaccedcc6011aec3ae1a988ffcd67d3aa4b95dc595a3cabfff90"
+      url "https://github.com/tool3/dvd/releases/download/v1.4.2/dvd-darwin-x64.tar.gz"
+      sha256 "cf29af5ea72ddd0162f48b897040760a19966c8234cc5acf71b9510cfb0aebcd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tool3/dvd/releases/download/v1.4.1/dvd-linux-arm64.tar.gz"
-      sha256 "6eb779a7ac21c936ef586e9ce7d3a5b41a05be99d911db6ff9f2ca895200d578"
+      url "https://github.com/tool3/dvd/releases/download/v1.4.2/dvd-linux-arm64.tar.gz"
+      sha256 "520ed93502d4e3599b299ecdb00d977f10c745677094e357486da0875870349d"
     else
-      url "https://github.com/tool3/dvd/releases/download/v1.4.1/dvd-linux-x64.tar.gz"
-      sha256 "4f35e104259034622331b31329148f9751f0b10e111cd6bd3d912379df482e9a"
+      url "https://github.com/tool3/dvd/releases/download/v1.4.2/dvd-linux-x64.tar.gz"
+      sha256 "ca66ac2faf9ef2d8b3b550fc0fc0bfbc18940ca32605d1d50385e68af28675b2"
     end
   end
 
